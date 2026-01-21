@@ -19,12 +19,12 @@ export default function LoginComponent() {
     };
 
     return (
-        <Card className="border">
+        <Card className="border ">
             <Card.Header>
                 <Card.Title className="text-xl font-medium">
                     Login
                 </Card.Title>
-                <Card.Description >
+                <Card.Description className="text-gray-600" >
                     Login to continue
                 </Card.Description>
             </Card.Header>
@@ -45,7 +45,7 @@ export default function LoginComponent() {
                         }}
                     >
                         <Label>Email</Label>
-                        <Input className={"border border-gray-500"} placeholder="john@example.com" />
+                        <Input className={"border border-gray-300 placeholder:text-gray-400 focus-visible:ring-1  ring-blue-500 focus:ring-1 "} placeholder="john@example.com" />
                         <FieldError />
                     </TextField>
 
@@ -69,17 +69,17 @@ export default function LoginComponent() {
                         }}
                     >
                         <Label>Password</Label>
-                        <Input className={"border border-gray-500"} placeholder="Enter your password" />
-                        <Description>Must be at least 8 characters with 1 uppercase and 1 number</Description>
+                        <Input className={"border-gray-300 focus-visible:ring-1 focus:ring-1 ring-blue-500 placeholder:text-gray-400 border"} placeholder="Enter your password" />
+                        <Description className="text-gray-400">Must be at least 8 characters with 1 uppercase and 1 number</Description>
                         <FieldError />
                     </TextField>
 
                     <div className="flex gap-2">
-                        <Button type="submit">
+                        <Button className={"text-white bg-blue-500 hover:bg-blue-600"} type="submit">
                             <Check />
                             Submit
                         </Button>
-                        <Button type="reset" variant="secondary">
+                        <Button  className="text-black" type="reset" variant="secondary">
                             Reset
                         </Button>
                     </div>

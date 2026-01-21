@@ -144,7 +144,7 @@ export default function DocumentUpload() {
       </Card.Header>
 
       <Card.Content className="space-y-6">
-        {/* Tag Selector */}
+ 
         <div className="space-y-2">
           <Label>Select Tag</Label>
           <Select
@@ -165,8 +165,6 @@ export default function DocumentUpload() {
             </Select.Popover>
           </Select>
         </div>
-
-        {/* Drag and Drop Area */}
         <div className="space-y-2">
           <Label>Upload Documents (Images & PDFs)</Label>
           <div
@@ -203,7 +201,7 @@ export default function DocumentUpload() {
                 }
               </Text>
               <Text className="text-sm text-gray-400">
-                Supports: Images (PNG, JPG, etc.) and PDF files
+               {"   "} Supports: Images (PNG, JPG, etc.) and PDF files
               </Text>
             </div>
           </div>
@@ -211,13 +209,12 @@ export default function DocumentUpload() {
           <Button
             variant="secondary"
             onPress={handleUploadClick}
-            className="w-full mt-2"
+            className="text-black w-full"
           >
             Browse Files
           </Button>
         </div>
 
-        {/* File Previews */}
         {files.length > 0 && (
           <div className="space-y-2">
             <Label>Uploaded Files ({files.length})</Label>
@@ -254,7 +251,7 @@ export default function DocumentUpload() {
                       e.stopPropagation()
                       removeFile(index)
                     }}
-                    className="absolute -top-2 -right-2 w-6 h-6 bg-red-500 text-white rounded-full
+                    className="absolute -top-2 -right-2 w-6 h-6 bg-red-500 cursor-pointer text-white rounded-full
                                flex items-center justify-center text-sm
                                opacity-0 group-hover:opacity-100 transition-opacity"
                   >
@@ -281,9 +278,10 @@ export default function DocumentUpload() {
 
         {/* Submit Button */}
         <Button
+        
           onPress={handleSubmit}
           isDisabled={!selectedTag || files.length === 0 || isSubmitting}
-          className="w-full"
+          className="w-full text-white bg-blue-500 hover:bg-blue-600"
         >
           {isSubmitting ? 'Submitting...' : 'Submit Documents'}
         </Button>
